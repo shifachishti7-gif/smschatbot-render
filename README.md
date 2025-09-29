@@ -139,6 +139,3 @@ with a JSON body:
 - Render automatically sets the `PORT` environment variable.
 
 ---
-
-## 📄 License
-This project is open-source under the [MIT License](LICENSE).
